@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bare Windows Co. | Builder partnership pilot</title>
+<!--
+  WORKING NAME: "Bare Windows Co." is a placeholder brand (01-brief.md). Not final.
+  Purpose: short pitch for a west-end builder's sales centre (start with eQ Homes), per the PIVOT in 00-scorecard.md.
+  All figures come from 05-gtm.md (Revision 1), 03-market.md and 04-product.md. The referral fee (~5%) is an
+  [ASSUMPTION] from 05-gtm; per-home fee amounts are projections at listed prices.
+  Replace [Builder] with the builder's name before presenting. Navigation: arrow keys, space, click right/left half, swipe.
+-->
+<style>
+:root{--bg:#f3f2ee;--surface:#fbfbf8;--tint:#e4e9e3;--ink:#1c2420;--muted:#4f5a54;--line:#d5dad4;--accent:#24483d;--accent-ink:#f6f7f3;--accent-soft:#d3e0d8;
+  --font:"Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased;overflow:hidden}
+.deck{position:relative;height:100dvh;width:100vw}
+.slide{position:absolute;inset:0;padding:clamp(24px,5vw,72px) clamp(22px,7vw,110px) 84px;display:flex;flex-direction:column;justify-content:safe center;
+  opacity:0;visibility:hidden;transform:translateX(24px);transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1),visibility .45s;overflow-y:auto}
+.slide.active{opacity:1;visibility:visible;transform:none}
+@media (prefers-reduced-motion:reduce){.slide{transition:none;transform:none}}
+.slide.dark{background:var(--accent);color:var(--accent-ink)}
+.slide.dark .muted{color:#c9d8d0}
+h1{font-size:clamp(2rem,5.6vw,4rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 .45em;max-width:20ch}
+h2{font-size:clamp(1.6rem,3.8vw,2.7rem);line-height:1.12;letter-spacing:-.015em;margin:0 0 .6em;max-width:24ch}
+h3{font-size:1.1rem;margin:0 0 .35em}
+p,li{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.55;max-width:62ch}
+p{margin:0 0 .8em}
+.muted{color:var(--muted)}
+.kicker{font-size:.85rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px;opacity:.85}
+.grid{display:grid;gap:18px}
+@media (min-width:820px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g21{grid-template-columns:1.3fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card p{font-size:1rem;margin:0;color:var(--muted)}
+.card.hl{border:2px solid var(--accent)}
+.num{font-size:clamp(2rem,4.5vw,3rem);font-weight:750;letter-spacing:-.02em;line-height:1.05;color:var(--accent)}
+.label{font-size:.82rem;font-weight:650;padding:3px 9px;border-radius:999px;background:var(--accent-soft);display:inline-block;margin-bottom:8px}
+ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ul.clean li{padding-left:26px;position:relative}
+ul.clean li::before{content:"";position:absolute;left:0;top:.7em;width:14px;height:2px;background:currentColor;opacity:.7}
+.tl{display:grid;gap:10px;margin-top:6px}
+.tl .r{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.tl .r:last-child{border-bottom:0}
+.tl b{color:var(--accent)}
+.tl span{font-size:1rem}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}
+.dark .note{color:#c9d8d0}
+.bar{position:fixed;left:0;right:0;bottom:0;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;z-index:5;pointer-events:none}
+.bar>*{pointer-events:auto}
+.counter{font-size:.9rem;font-variant-numeric:tabular-nums;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.navb{display:flex;gap:8px}
+.navb button{width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.2rem;cursor:pointer}
+.navb button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.progress{position:fixed;top:0;left:0;height:4px;background:var(--accent);transition:width .35s;z-index:6}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:34px}
+.mark{width:30px;height:30px;border-radius:8px;border:2px solid currentColor;display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:3px}
+.mark i{background:currentColor;border-radius:2px}.mark i:nth-child(n+3){opacity:.35}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<main class="deck" id="deck" aria-live="polite">
+
+<!-- 1. Title -->
+<section class="slide dark active" aria-label="Slide 1">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Bare Windows Co.</div>
+  <h1>Move-in-ready windows for your buyers.</h1>
+  <p class="muted">A proposed referral pilot for [Builder]'s west-end communities. Whole-house blinds, measured from your floor plans and installed in your buyers' move-in week.</p>
+  <p class="note">Local owner-operator in Ottawa's west end. Working name.</p>
+</section>
+
+<!-- 2. Buyer problem -->
+<section class="slide" aria-label="Slide 2">
+  <h2>Your buyers get keys to 15-25 bare windows.</h2>
+  <div class="grid g21">
+    <ul class="clean">
+      <li>Window coverings are a must-buy at move-in, and confusing to buy: many windows, several stores, per-window pricing.</li>
+      <li>Most installers measure once the family has moved in, then take 2-3 weeks to make and install.</li>
+      <li>So the first weeks in a new home are often paper shades and neighbours who can see in.</li>
+      <li>That lands right when your buyers are forming their opinion of the home and your team.</li>
+    </ul>
+    <div class="card">
+      <span class="label">Ottawa reference point</span>
+      <div class="num">$2.6k-$3k</div>
+      <p>Typical whole-house blinds jobs found in Ottawa reviews (HomeStars). Buyers already spend this. The question is timing and hassle.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Offer -->
+<section class="slide" aria-label="Slide 3">
+  <h2>The offer to your buyers</h2>
+  <p><strong>"Privacy blinds up in your move-in week if you sign 5+ weeks before possession; drapery within 2 weeks of keys."</strong></p>
+  <div class="grid g3">
+    <div class="card"><h3>Essential</h3><div class="num">$3,200</div><p>Cordless rollers throughout, blackout in bedrooms, patio vertical blind.</p></div>
+    <div class="card hl"><h3>Comfort</h3><div class="num">$4,500</div><p>Adds top-down / bottom-up cellular in baths, solar screens in the great room, lined patio panel. All Canadian-made.</p></div>
+    <div class="card"><h3>Designer</h3><div class="num">$8,000</div><p>Adds blackout cellular bedrooms, drapery with sheers on track, motorised great-room shades.</p></div>
+  </div>
+  <p class="note">Prices for a typical ~18-window home, installed. One fixed price for the whole house. Motorised shades available as an add-on ($450/window). If we miss a move-in week we promised, temporary shades are free and the buyer gets $250 off.</p>
+</section>
+
+<!-- 4. How it works with plans and PDI -->
+<section class="slide" aria-label="Slide 4">
+  <h2>How it works with your plans and PDI</h2>
+  <div class="grid g2">
+    <div class="tl">
+      <div class="r"><b>P-35 days</b><span>Buyer signs and pays a 50% deposit (latest date for the move-in-week promise).</span></div>
+      <div class="r"><b>P-24</b><span>We order from your model's floor plans, outside-mount so small site differences don't matter.</span></div>
+      <div class="r"><b>PDI</b><span>We check-measure every window during or after the pre-delivery inspection.</span></div>
+      <div class="r"><b>P+1 to P+7</b><span>Blinds installed in move-in week. Drapery within 2 weeks of keys.</span></div>
+    </div>
+    <div class="card">
+      <h3>What we'd need from you</h3>
+      <ul class="clean" style="font-size:1rem">
+        <li>Window schedules or floor plans for the models in the pilot community.</li>
+        <li>PDI dates for referred buyers, or a contact who can share them.</li>
+        <li>If you already run a pre-possession measure visit, a slot to join it.</li>
+      </ul>
+      <p class="note" style="margin-top:14px">P = possession date. Buyers who sign later still get service, installed about 2-3 weeks after keys.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. What the builder gets -->
+<section class="slide" aria-label="Slide 5">
+  <h2>What [Builder] gets</h2>
+  <div class="grid g3">
+    <div class="card"><h3>A better first week</h3><p>Buyers move into a home with privacy and dark bedrooms from the first nights, instead of bare glass.</p></div>
+    <div class="card"><h3>A referral fee</h3><div class="num">~5%</div><p>Of each referred package that installs. At listed prices that is about $160 (Essential) to $400 (Designer) per home. Projection; terms to agree.</p></div>
+    <div class="card"><h3>No work for your team</h3><p>Hand over a flyer or link with the closing package. We handle quotes, orders, install and any follow-up with the buyer directly.</p></div>
+  </div>
+  <p class="note">The fee is a proposal, not a fixed term. Sales centres can also choose to pass it on to buyers as a discount.</p>
+</section>
+
+<!-- 6. Safety and accountability -->
+<section class="slide" aria-label="Slide 6">
+  <h2>Safe for families, and accountable</h2>
+  <div class="grid g2">
+    <ul class="clean">
+      <li><strong>Cordless on every window.</strong> No loose or looped cords, in line with Health Canada's rules for corded window coverings.</li>
+      <li><strong>Owner-installed.</strong> The founder, an engineer, measures and installs every home personally. No subcontractors in your buyers' homes.</li>
+      <li><strong>Documented measures.</strong> Every window gets a measure sheet with photos, signed off by the buyer.</li>
+    </ul>
+    <ul class="clean">
+      <li><strong>Liability insurance</strong> (about $2M general liability) in place before the first install.</li>
+      <li><strong>1-year workmanship guarantee</strong> plus the manufacturer's product warranty.</li>
+      <li><strong>Working at height:</strong> a platform and a second person for any window over ~12 ft.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7. Pilot -->
+<section class="slide" aria-label="Slide 7">
+  <h2>A simple pilot: one community, three months</h2>
+  <div class="grid g21">
+    <div>
+      <ul class="clean">
+        <li><strong>Scope:</strong> up to 10 referred buyers in one west-end community over 3 months.</li>
+        <li><strong>Your side:</strong> a flyer or link in the closing package, plus model plans and PDI dates.</li>
+        <li><strong>Our side:</strong> quote within 24 hours, install, buyer follow-up, a monthly one-page report.</li>
+        <li><strong>Capacity:</strong> up to 2 move-in-week installs per month at launch. Referrals beyond that are installed within about 2-3 weeks of keys.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What we'd report back</h3>
+      <ul class="clean" style="font-size:1rem">
+        <li>Referrals and quotes</li>
+        <li>Packages installed</li>
+        <li>Installs on the promised week</li>
+        <li>Plans that matched at PDI</li>
+        <li>Buyer feedback</li>
+      </ul>
+      <p class="note">No results yet: this pilot is how we'd find out.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Next step -->
+<section class="slide dark" aria-label="Slide 8">
+  <h2>Next step</h2>
+  <p>Pick one community and two or three models. We'll map their windows from your plans and come back with fixed package prices for each model within a week.</p>
+  <p class="muted">Then a 3-month pilot, reviewed together at the end. No commitment beyond that.</p>
+  <p class="note">Contact: [founder name] · [phone] · [email]</p>
+</section>
+
+</main>
+<div class="bar">
+  <span class="counter" id="counter">1 / 8</span>
+  <div class="navb"><button id="prev" aria-label="Previous slide">&#8592;</button><button id="next" aria-label="Next slide">&#8594;</button></div>
+</div>
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.slide')), i=0;
+  var counter=document.getElementById('counter'), prog=document.getElementById('progress');
+  function go(n){
+    i=Math.max(0,Math.min(slides.length-1,n));
+    slides.forEach(function(s,k){s.classList.toggle('active',k===i);s.setAttribute('aria-hidden',k!==i);});
+    counter.textContent=(i+1)+' / '+slides.length;
+    prog.style.width=((i+1)/slides.length*100)+'%';
+    if(location.hash!=='#'+(i+1)) history.replaceState(null,'','#'+(i+1));
+  }
+  document.getElementById('next').onclick=function(e){e.stopPropagation();go(i+1)};
+  document.getElementById('prev').onclick=function(e){e.stopPropagation();go(i-1)};
+  document.addEventListener('keydown',function(e){
+    if(['ArrowRight','PageDown',' '].indexOf(e.key)>-1){e.preventDefault();go(i+1)}
+    else if(['ArrowLeft','PageUp'].indexOf(e.key)>-1){e.preventDefault();go(i-1)}
+    else if(e.key==='Home') go(0); else if(e.key==='End') go(slides.length-1);
+  });
+  document.getElementById('deck').addEventListener('click',function(e){
+    if(window.getSelection().toString()) return;
+    go(e.clientX>window.innerWidth/2?i+1:i-1);
+  });
+  var x0=null,y0=null;
+  document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(x0===null) return; var dx=e.changedTouches[0].clientX-x0, dy=e.changedTouches[0].clientY-y0;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)) go(dx<0?i+1:i-1); x0=null;
+  },{passive:true});
+  var h=parseInt(location.hash.slice(1),10); go(h?h-1:0);
+})();
+</script>
+</body>
+</html>
