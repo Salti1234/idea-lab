@@ -17,3 +17,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | curtains-ottawa | master | step 3 complete; dispatched devils-advocate round 1
 2026-12-04 00:00 | curtains-ottawa | devils-advocate | 06-critique.md round 1: 2 blockers (pricing/cost; move-in timeline), inflated: unit_economics, feasibility, founder_fit, problem_demand
 2026-12-04 00:00 | curtains-ottawa | master | re-dispatched gtm to resolve blockers (critique round 1 of 2)
+2026-12-04 00:00 | curtains-ottawa | gtm | 05-gtm.md revision 1: ARPU $3,950 base, GM 37%, unit_economics 2; both blockers addressed
+2026-12-04 00:00 | curtains-ottawa | master | dispatched devils-advocate round 2 (final)
