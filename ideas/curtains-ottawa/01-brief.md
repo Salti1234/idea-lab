@@ -1,45 +1,53 @@
-# Move-In Window Packages (Ottawa) — working name "Bare Windows Co."
+# Move-In Window Packages (Ottawa West) — working name "Bare Windows Co."
 
-**Pitch (one line):** For new-build homeowners in Ottawa's suburbs who move into a house with 15–25 bare windows, Bare Windows Co. is a whole-home curtains-and-blinds service that measures, supplies and installs everything in one booking at a fixed package price. Unlike big-box stores (DIY or slow installs) and franchise dealers (per-window upselling), it sells the whole house as one simple quote, timed to the possession date.
+**Pitch (one line):** For new-build homeowners in Ottawa's west-end suburbs who move into a house with 15–25 bare windows, Bare Windows Co. is a whole-home curtains-and-blinds service that measures, supplies and installs everything in one booking at a fixed package price. Unlike big-box stores (DIY or slow installs) and franchise dealers (per-window upselling), it sells the whole house as one quote, timed to the possession date, and an engineer does the measuring and the install.
 
 ## Problem
-"We just got the keys, every window is bare, the neighbours can see in, the kids can't sleep, and I have no time to deal with 20 windows and three stores." Window coverings are a must-buy at move-in, but people find them confusing (fabrics, mounts, lead times).
+"We just got the keys, every window is bare, the neighbours can see in, and I have no time to deal with 20 windows and three stores." Coverings are a must-buy at move-in, but they are confusing to buy.
 
 ## Target customer (beachhead)
-- **Who:** Couples or families aged 30–45 buying a new single-family home or townhouse in Barrhaven, Findlay Creek, Kanata or Orléans.
-- **Context:** Ottawa had about 9,500 housing starts in 2025, and starts were up ~8% year to date in 2026, led by single-family homes (CMHC via CTV). Builders hand over homes with no window coverings [ASSUMPTION: true for most production builders; standard blinds packages are rare].
-- **Trigger moment:** 30–60 days before possession, and the first 2 weeks after it. These buyers are reachable in each subdivision's Facebook group and builder-community chats.
+- **Who:** Couples or families aged 30–45 taking possession of a new single-family home or townhouse in **Kanata, Stittsville and Richmond**. Barrhaven-west is a second ring. All of these are a short drive from the founder's west-end home.
+- **Active communities (late 2026):** Abbott's Run (Minto, Kanata-Stittsville), Brookline/Arcadia (Minto, Kanata), EdenWylde (Cardel, Stittsville), Northwoods (Kanata, spring-2026 occupancy), Magnolia (Stittsville, about 2,000 homes planned, occupancy from late 2026), Fox Run (Caivan/Metric, Richmond, 650 homes) and Richmond Meadows (Mattamy, about 1,100 homes).
+- **Context:** about 9,500 Ottawa housing starts in 2025, up ~8% in 2026 (CMHC via CTV). Builders hand over homes bare [ASSUMPTION].
+- **Trigger moment:** 30–60 days before possession and the first 2 weeks after it. These buyers can be reached through community Facebook groups.
 
 ## Solution & magic moment
-One consultation, a curated three-tier menu (Essential / Comfort / Designer: blinds for bedrooms and baths, drapery for living areas), a whole-house quote within 48 h, then one install day. **Magic moment:** they walk in after installation and every room is private, dark at night and finished, all handled in one booking.
+One in-home consult and precise measure, a three-tier menu (Essential / Comfort / Designer: blinds for bedrooms and baths, drapery for living areas), a whole-house quote within 48 h, then one install day done by the founder. **Magic moment:** they come home after install day and every room is private, dark at night and finished.
 
-Product scope: **curtains + blinds/shades from day one.** Curtains alone cover only part of the house [ASSUMPTION: most new-build buyers want blinds or roller shades in bedrooms and baths]. Motorised shades are a margin upsell for tall great-room windows, not the core product.
+**Founder measures and installs in v0.1.** An engineer's precise measuring (squareness, recess depth, a documented measure sheet) cuts remakes, the main margin killer in this trade, and removes subcontractor risk. Needs liability insurance (~$2M CGL [ASSUMPTION]) and working-at-height safety: a proper platform and a second person for great-room windows over ~12 ft.
 
 ## Business model (first guess)
-- Revenue per home: $3k–$8k installed [ASSUMPTION; Canadian custom blinds cost ~$200–$500/window, motorised ~$400–$1,000, custom drapery several hundred to $1,000+/window].
-- Supply: wholesale orders from Canadian made-to-measure blind and drapery fabricators [ASSUMPTION: dealer accounts are available to a new small business], plus a freelance seamstress for custom drapery. Installers paid per window or per job.
-- Target 40–50% gross margin [ASSUMPTION]. Founder sells, while subcontractors measure and install.
-- Start-up: samples, measuring kit, liability insurance, website, ads and a remake reserve. About $8k–$15k [ASSUMPTION].
+- **Revenue per home:** $3k–$8k installed [ASSUMPTION: custom blinds ~$200–$500/window, drapery several hundred to $1,000+].
+- **Margin:** no paid install labour, so target **55–65%** gross [ASSUMPTION], up from 40–50%; the founder's time is the real cost.
+- **Capacity:** roughly 12–16 founder-hours per home (consult and measure 3 h, admin and ordering 2 h, install 7–10 h for 15–25 windows) [ASSUMPTION]. At 10–25 hrs/week that is **about 3–6 homes per month**, or about $10k–$40k revenue per month at full load.
+- **Hire a first installer when** demand stays above ~6 homes/month for 2 months or install backlog exceeds 3 weeks; founder keeps measuring.
+- **Sourcing (hypothesis for `sourcing` to test, not decided):**
+  - *China made-to-measure:* lower unit cost (drapery, tracks/rods, possibly motorised parts). Risks: 3–6+ week lead time vs possession dates, duties and brokerage fees, quality variance, slow remakes, minimum orders.
+  - *Canadian fabricators:* higher cost, but 1–2 week turnaround and easy remakes.
+  - *Likely hybrid:* China for drapery and hardware ordered early; local for fast-turn blinds and remakes.
+- **Start-up:** samples, insurance, ladder and safety gear, website, ads and a remake reserve. About $6k–$12k [ASSUMPTION; lower because the founder already owns tools].
 
 ## MVP scope
-**In v0.1:** one subdivision cluster (start with Barrhaven/Findlay Creek), three package tiers, about 2 supplier lines, 1 measurer-installer, deposit-based ordering (50% upfront covers the product cost), a landing page with a possession-date booking form, and Facebook-group and door-hanger outreach.
-**Out:** a showroom, in-house sewing workshop, commercial or fire-rated work, builder contracts, wide fabric libraries, a smart-home integration business.
+**In v0.1:** one west-end cluster (Kanata/Stittsville first, with Richmond next), three package tiers, 2 supplier lines (one local, plus one China trial order), founder measures and installs, 50% deposit covers product cost, a landing page with a possession-date booking form, and Facebook-group and door-hanger outreach.
+**Out:** showroom, sewing workshop, hired installers, commercial/fire-rated work, builder contracts.
 
 ## Key assumptions to validate
-1. **New-build buyers will buy a whole-home package from a new local brand** rather than going to Home Depot, IKEA or a franchise. *Test:* run a $300 ad plus posts in 3 subdivision Facebook groups offering "possession-day window package" consults. Target 15+ consult bookings in 3 weeks.
-2. **Margins hold after remakes and subcontractor costs.** *Test:* get real wholesale price lists from 2–3 fabricators and quotes from 2 local installers, then cost out 3 sample homes.
-3. **Reliable measurers and installers can be hired part-time.** *Test:* post on Kijiji/Facebook and contact 3 independent installers. Need at least 2 who are willing and have references.
+1. **New-build buyers will buy a whole-home package from a new local brand.** *Test:* a $300 ad plus posts in 3 west-end community Facebook groups. Target 15+ consult bookings in 3 weeks.
+2. **Imported product arrives on time and to spec.** *Test:* order samples and one small order from 2 Chinese suppliers, then measure the lead time, landed cost and defects against a local quote.
+3. **Install time per home fits part-time hours.** *Test:* do the first 2 installs and log the hours per window.
 4. **The ticket size is real.** *Test:* the first 5 quotes should average $3k+.
 
 ## Alternative angles
-- **Interior designers and home stagers:** you become their "workroom". Low acquisition cost and repeat orders, but they own the client, squeeze price and need proof of quality first. Best as channel #2.
-- **Airbnb hosts and property managers:** blackout, durable, standardised units with repeat volume. They're price-sensitive, buy by the unit and want low prices over design, so the margin is thinner.
-- **Builders, developers and condo handover:** the biggest volume, but long cycles, bid-based thin margins, and it needs a track record you don't have yet. Revisit in year 2.
-- **Commercial (offices, clinics, medical cubicle curtains):** recurring, B2B and steady, but fire-rated fabrics and compliance specs plus procurement processes make it a harder first step for someone new to the industry.
-
-**Why this beachhead:** It's the only segment with an urgent, dated trigger, a big basket, consumer-style marketing (the founder's strength) and no gatekeeper between the founder and the buyer.
+- **Interior designers and stagers:** be their workroom; repeat orders but price pressure. Channel #2.
+- **Airbnb hosts / property managers:** repeat volume, thinner margin; suits China-sourced blackout product.
 
 ## Founder fit
-**3 / 5.** Strengths: sales and marketing is this business's bottleneck, the budget fits a service model, and Ottawa's new-build volume is real. Weaknesses: no industry knowledge (fabrics, mounts, supplier terms), total dependence on reliable subcontractors, measurement remakes eat margin, and 10–25 hrs/week limits consults to evenings and weekends. Competitors already serve these suburbs (Budget Blinds Ottawa West, Gotcha Covered Kanata, Home Depot install, local drapery shops), so the edge must be packaging and speed.
+**4 / 5.** Strengths: sales/marketing covers demand, engineering precision cuts remakes, owned tools and self-install raise margin and remove hiring risk, lives ~15–25 min from target subdivisions [ASSUMPTION], budget fits. Weaknesses: no industry knowledge (fabrics, mounts, supplier terms), part-time caps volume at ~3–6 homes/month, and competitors already sit in the west end (Budget Blinds Ottawa West, Gotcha Covered Kanata, Home Depot). Edge must be packaging, speed and measure quality.
 
-*Sources: CTV Ottawa/CMHC housing starts 2025–2026; Ecoline Windows and Home Depot Canada price guides; BBB, Houzz and Gotcha Covered directory listings for Ottawa competitors.*
+*Sources: CTV Ottawa/CMHC housing starts; [Minto Abbott's Run](https://www.minto.com/ottawa/new-homes/Abbott's-Run/Sign-Up~2742.html), [Minto Kanata](https://www.minto.com/ottawa/new-homes-condos/projects/Kanata~1162.html), [Cardel EdenWylde](https://www.cardelhomes.com/ontario/edenwylde), [allthingshome Stittsville launches](https://allthingshome.ca/new-homes/articles/article/stittsville-heats-up-with-launch-of-westwood-and-edenwylde/), [Caivan Fox Run](https://caivan.com/ottawa/fox-run/), [allthingshome Fox Run](https://allthingshome.ca/new-homes/developments/fox-run-richmond/); price guides from Ecoline and Home Depot Canada.*
+
+## Changes in this revision
+- Founder measures and installs personally. Subcontracted installers are removed from v0.1, margin raised to 55–65%, capacity set at about 3–6 homes per month, and a hiring trigger added.
+- Sourcing reframed as a China vs Canadian (likely hybrid) hypothesis for the `sourcing` agent.
+- Beachhead moved to the west end (Kanata, Stittsville, Richmond), with named active communities.
+- Founder fit raised from 3 to 4.
