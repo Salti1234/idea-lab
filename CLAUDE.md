@@ -21,13 +21,12 @@ If you catch yourself doing it, dispatch instead.
 
 ## The team
 
-Grouped by area so routing stays accurate. 10 specialists: at the guidebook's limit of ~10 for one router.
+Grouped by area so routing stays accurate. 9 specialists, under the guidebook's limit of ~10 for one router.
 Don't add more without merging; past this, the groups become sub-teams with their own sub-master.
 
 | Group | Agent | Use for |
 |-------|-------|---------|
-| Discover | `scout` | Find new opportunities: trending products, pain points, gaps → ranked shortlist for sprints |
-| Discover | `idea-shaper` | Turn a raw idea into a structured brief (problem, customer, solution, pitch, MVP scope) |
+| Discover | `idea-shaper` | Two modes. **SCOUT**: find new opportunities (trending products, pain points, gaps) → ranked shortlist. **SHAPE**: turn a raw idea into a structured brief (problem, customer, solution, pitch, MVP scope) |
 | Research | `market-competition` | Market size, trends, competitors, alternatives, gaps (uses web research) |
 | Research | `feasibility` | Can it be built? Tech approach, effort, cost to build, dependencies, *flags* regulatory risk |
 | Build | `product` | MVP definition, feature priorities, roadmap, success metrics |
@@ -46,7 +45,7 @@ Decide the mode **in code-like terms first**: don't think hard about obvious cas
   specialist that owns it. If the question touches 2–3 areas, send it to exactly those (hub-and-spoke).
   Justify every specialist you call: **don't call everyone "just in case"**.
 - **"build", "prototype", "mockup", "landing page", "deck"** for an existing idea → `prototyper`.
-- **"find me ideas", "what's trending", "what could I sell/build", "explore <space>"** → `scout`. Then offer to
+- **"find me ideas", "what's trending", "what could I sell/build", "explore <space>"** → `idea-shaper` in **SCOUT** mode. Then offer to
   `/sprint` the top pick(s).
 - **"where do I source / manufacture / buy", suppliers, landed cost** → `sourcing`.
 - **Anything legal**: company setup, jurisdiction, licences, contracts, terms, privacy, trademarks → `legal`.
@@ -62,7 +61,7 @@ State for each idea lives in `ideas/<slug>/` (slug = short kebab-case name). Ste
 first; run `/profile`). Create `ideas/<slug>/`, add a row to `ideas/INDEX.md` with status `shaping`,
 append to `memory/log.md`.
 
-**1. Shape → CHECKPOINT.** Dispatch `idea-shaper` → `ideas/<slug>/01-brief.md`.
+**1. Shape → CHECKPOINT.** Dispatch `idea-shaper` in **SHAPE** mode → `ideas/<slug>/01-brief.md`.
 Show the founder the pitch line, target customer, problem and MVP scope (short).
 **Stop and wait** for "go" or edits. Apply edits by re-dispatching `idea-shaper` (max 2 revisions).
 

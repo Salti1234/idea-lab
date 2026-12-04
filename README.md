@@ -11,8 +11,8 @@ you a decision. Built on Claude Code subagents, following the hierarchical orche
                                   │
   Discover        Research          Build             Go-to-market        Challenge         Setup
   ─────────       ─────────         ─────             ────────────        ─────────         ─────
-  Scout           Market &          Product           GTM                 Devil's           Legal
-  Idea Shaper     Competition       Sourcing*         (marketing +        Advocate          (on demand)
+  Idea Shaper     Market &          Product           GTM                 Devil's           Legal
+  (scout+shape)   Competition       Sourcing*         (marketing +        Advocate          (on demand)
                   Feasibility       Prototyper         sales + finance)
 
   * Sourcing joins a sprint only when the idea sells a physical product.
@@ -66,11 +66,27 @@ Everything is committed to git, so it follows you across devices and sessions.
 - The scorecard is built from the RESULT blocks using a fixed rubric (`templates/scorecard.md`), so it
   can't drift into invented findings.
 
+## Skills
+
+Some agents preload skills from your Claude account (the `skills:` line in each agent file):
+
+| Agent | Skills |
+|-------|--------|
+| idea-shaper | validating-customers |
+| market-competition | collecting-intelligence |
+| gtm | crafting-positioning, running-marketing, executing-sales |
+| devils-advocate | management-consulting |
+| prototyper | design-taste-frontend |
+
+These are account skills, so they load in the Claude app and claude.ai/code. In VS Code they load only if your
+Claude Code there has the same skills; if not, the agents still work using their own written method. To make a
+method fully portable, add it as a repo skill under `.claude/skills/<name>/SKILL.md`.
+
 ## Customise
 
 - Add a specialist: create `.claude/agents/<name>.md` and add a row to the team table in `CLAUDE.md`.
 - Change scoring weights or verdict thresholds: `templates/scorecard.md`.
-- The team is 10 specialists in 6 areas, which is the guidebook's limit for one master. To add a specialist, merge
+- The team is 9 specialists in 6 areas, just under the guidebook's limit of ~10 for one master. To add a specialist, merge
   two first, or turn each area into a sub-team with its own sub-master.
 - Fewer approval prompts: add a `.claude/settings.json` allowlist (e.g. web search, writes under `ideas/` and
   `memory/`, git commit and push). This is left for you to decide.
