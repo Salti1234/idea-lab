@@ -10,3 +10,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | curtains-ottawa | idea-shaper | brief revised (rev 1): self-install, west-end beachhead, China as hypothesis; founder_fit 4; awaiting checkpoint
 2026-12-04 00:00 | curtains-ottawa | product | 04-product.md written (confidence low)
 2026-12-04 00:00 | curtains-ottawa | feasibility | 02-feasibility.md written (feasibility 4, confidence medium)
+2026-12-04 00:00 | curtains-ottawa | market-competition | 03-market.md written (demand 3, size 3, differentiation 2; confidence medium)
