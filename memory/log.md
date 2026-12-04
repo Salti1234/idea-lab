@@ -13,3 +13,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | curtains-ottawa | market-competition | 03-market.md written (demand 3, size 3, differentiation 2; confidence medium)
 2026-12-04 00:00 | curtains-ottawa | sourcing | 04b-sourcing.md written (hybrid recommended; confidence medium)
 2026-12-04 00:00 | curtains-ottawa | master | step 2 complete; dispatched gtm
+2026-12-04 00:00 | curtains-ottawa | gtm | 05-gtm.md written (gtm_clarity 3, unit_economics 3; confidence medium)
+2026-12-04 00:00 | curtains-ottawa | master | step 3 complete; dispatched devils-advocate round 1
