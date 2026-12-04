@@ -5,15 +5,17 @@ you a decision. Built on Claude Code subagents, following the hierarchical orche
 [AI Agent Guidebook](https://github.com/ai-curriculum-project/ai-agent-guidebook/tree/main/guides/agents-subagents).
 
 ```
-                 You (phone · web · desktop)
-                           │
-                  Master (CLAUDE.md)       plans · routes · combines · handles failures
-                           │
- ┌──────────┬──────────┬───┴──────┬─────────┬──────────┬───────┬─────────┐
- Idea      Feasibility Market &   Product   Marketing  Sales   Finance   Prototyper
- Shaper                Competition                                      (landing page
-                           │                                             + pitch deck)
-                    Devil's Advocate  (attacks everything, max 2 rounds)
+                       You (phone · web · desktop)
+                                  │
+                         Master (CLAUDE.md)     plans · routes · combines · handles failures
+                                  │
+  Discover        Research          Build             Go-to-market        Challenge         Setup
+  ─────────       ─────────         ─────             ────────────        ─────────         ─────
+  Scout           Market &          Product           Marketing           Devil's           Legal
+  Idea Shaper     Competition       Sourcing*         Sales               Advocate          (on demand)
+                  Feasibility       Prototyper        Finance
+
+  * Sourcing joins a sprint only when the idea sells a physical product.
 ```
 
 ## Use it from anywhere
@@ -25,9 +27,11 @@ you a decision. Built on Claude Code subagents, following the hierarchical orche
 | Command | What it does |
 |---------|--------------|
 | `/profile` | 2-minute interview so every agent tailors advice to you. **Do this first.** |
+| `/scout [theme]` | Find new opportunities → ranked shortlist ready to sprint |
 | `/sprint <idea>` | Full idea sprint → GO / PIVOT / KILL scorecard |
 | `/ask <question>` | Quick question, routed to just the right specialist(s) |
 | `/build <slug>` | Clickable prototype + landing page and/or pitch deck |
+| `/legal <question>` | Company setup, jurisdiction, licences, contracts, trademarks, privacy |
 | `/ideas` | Your portfolio: verdicts, scores, next tests |
 | `/resume <slug>` | Continue a sprint that stopped partway |
 
@@ -36,11 +40,11 @@ you a decision. Built on Claude Code subagents, following the hierarchical orche
 | Step | Who | Output |
 |------|-----|--------|
 | 1. Shape | idea-shaper | `01-brief.md` → **you approve or edit** |
-| 2. Analyse (in parallel) | feasibility · market-competition · product | `02`, `03`, `04` |
+| 2. Analyse (in parallel) | feasibility · market-competition · product · sourcing* | `02`, `03`, `04`, `04b` |
 | 3. Go-to-market (in parallel) | marketing · sales · finance | `05`, `06`, `07` |
 | 4. Critique (max 2 rounds) | devils-advocate | `08-critique.md` |
 | 5. Decide | Master | `00-scorecard.md`: score /100, verdict, riskiest assumption, cheapest test |
-| 6. Build (on request) | prototyper | `prototype/index.html`, `pitch-deck.html` |
+| 6. Next steps (on request) | prototyper · legal | `prototype/index.html`, `pitch-deck.html`, `09-legal.md` |
 
 ## Memory (state)
 
@@ -66,6 +70,7 @@ Everything is committed to git, so it follows you across devices and sessions.
 
 - Add a specialist: create `.claude/agents/<name>.md` and add a row to the team table in `CLAUDE.md`.
 - Change scoring weights or verdict thresholds: `templates/scorecard.md`.
-- Keep the team at ≤ 10 specialists; past that, the guidebook recommends a second tier of sub-masters.
+- The team is grouped into 6 areas. At 12 specialists it's past the guidebook's ~10 for one router; if the
+  Master starts misrouting, turn each group into a sub-team with its own sub-master.
 - Fewer approval prompts: add a `.claude/settings.json` allowlist (e.g. web search, writes under `ideas/` and
   `memory/`, git commit and push). This is left for you to decide.

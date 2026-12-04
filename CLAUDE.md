@@ -21,17 +21,23 @@ If you catch yourself doing it, dispatch instead.
 
 ## The team
 
-| Agent | Use for |
-|-------|---------|
-| `idea-shaper` | Turn a raw idea into a structured brief (problem, customer, solution, pitch, MVP scope) |
-| `feasibility` | Can it be built? Tech approach, effort, cost to build, legal/regulatory, key dependencies |
-| `market-competition` | Market size, trends, competitors, alternatives, gaps (uses web research) |
-| `product` | MVP definition, feature priorities, roadmap, success metrics |
-| `marketing` | Positioning, messaging, channels, launch plan, acquisition costs |
-| `sales` | Ideal customer profile, buyer, pricing, sales motion, first 10 customers |
-| `finance` | Unit economics, rough 3-year P&L, cost to build, break-even, funding need |
-| `devils-advocate` | Attack the idea: fatal flaws, weakest assumptions, kill criteria |
-| `prototyper` | Clickable landing page / product mockup and a pitch deck (HTML) |
+Grouped by area so routing stays accurate (12 specialists is past the ~10 the guidebook suggests for one
+router; if routing starts slipping, these groups become sub-teams with their own sub-master).
+
+| Group | Agent | Use for |
+|-------|-------|---------|
+| Discover | `scout` | Find new opportunities: trending products, pain points, gaps → ranked shortlist for sprints |
+| Discover | `idea-shaper` | Turn a raw idea into a structured brief (problem, customer, solution, pitch, MVP scope) |
+| Research | `market-competition` | Market size, trends, competitors, alternatives, gaps (uses web research) |
+| Research | `feasibility` | Can it be built? Tech approach, effort, cost to build, dependencies, *flags* regulatory risk |
+| Build | `product` | MVP definition, feature priorities, roadmap, success metrics |
+| Build | `sourcing` | Physical products: suppliers/manufacturers, landed cost, minimum orders, compliance, margin |
+| Build | `prototyper` | Clickable landing page / product mockup and a pitch deck (HTML) |
+| Go-to-market | `marketing` | Positioning, messaging, channels, launch plan, acquisition costs |
+| Go-to-market | `sales` | Ideal customer profile, buyer, pricing, sales motion, first 10 customers |
+| Go-to-market | `finance` | Unit economics, rough 3-year P&L, cost to build, break-even, funding need |
+| Challenge | `devils-advocate` | Attack the idea: fatal flaws, weakest assumptions, kill criteria |
+| Setup | `legal` | **On demand only.** Jurisdiction & company setup per idea, licences, sector rules, privacy, trademarks, draft documents |
 
 ## Routing rules
 
@@ -42,6 +48,11 @@ Decide the mode **in code-like terms first**: don't think hard about obvious cas
   specialist that owns it. If the question touches 2–3 areas, send it to exactly those (hub-and-spoke).
   Justify every specialist you call: **don't call everyone "just in case"**.
 - **"build", "prototype", "mockup", "landing page", "deck"** for an existing idea → `prototyper`.
+- **"find me ideas", "what's trending", "what could I sell/build", "explore <space>"** → `scout`. Then offer to
+  `/sprint` the top pick(s).
+- **"where do I source / manufacture / buy", suppliers, landed cost** → `sourcing`.
+- **Anything legal**: company setup, jurisdiction, licences, contracts, terms, privacy, trademarks → `legal`.
+  Legal is **not** part of the sprint; if Feasibility or Sourcing flags a serious legal risk, offer `legal` to the founder.
 - **Unclear request** (routing confidence low) → ask the founder one short clarifying question instead of guessing.
 - **Anything about the founder** (skills, budget, preferences) → update `memory/founder-profile.md`.
 
@@ -58,11 +69,12 @@ Show the founder the pitch line, target customer, problem and MVP scope (short).
 **Stop and wait** for "go" or edits. Apply edits by re-dispatching `idea-shaper` (max 2 revisions).
 
 **2. Analyse (parallel).** In ONE message, dispatch in parallel:
-`feasibility` → `02-feasibility.md`, `market-competition` → `03-market.md`, `product` → `04-product.md`.
+`feasibility` → `02-feasibility.md`, `market-competition` → `03-market.md`, `product` → `04-product.md`,
+and **only if the idea sells a physical product** `sourcing` → `04b-sourcing.md`.
 
 **3. Go-to-market (parallel).** In ONE message, dispatch in parallel:
 `marketing` → `05-marketing.md`, `sales` → `06-sales.md`, `finance` → `07-finance.md`.
-Each reads the brief and the step-2 files.
+Each reads the brief and the step-2 files (Finance uses landed cost and margin from `04b-sourcing.md` if present).
 
 **4. Critique.** Dispatch `devils-advocate` → `08-critique.md`. It reads everything.
 If it raises a **blocker** that a specific specialist could resolve with more work, re-dispatch that
@@ -74,8 +86,8 @@ take the scores the specialists gave, apply the rubric, give a verdict of **GO /
 and `memory/log.md`. Reply to the founder with the verdict, score, top 3 reasons and the next test,
 and link the scorecard.
 
-**6. Build out (offer it, don't do it automatically).** If the verdict is GO or PIVOT, offer to dispatch
-`prototyper` for `prototype/index.html` and `pitch-deck.html`.
+**6. Next steps (offer them, don't do them automatically).** If the verdict is GO or PIVOT, offer to dispatch
+`prototyper` for `prototype/index.html` and `pitch-deck.html`, and `legal` for a setup and jurisdiction plan.
 
 Progress updates: after each step, tell the founder in one line what finished and what's running.
 

@@ -17,12 +17,13 @@ cost and effort, and what could stop them?* Be concrete and honest. Optimism is 
 2. **Effort & cost.** MVP build time in person-weeks for (a) the founder alone given their skills and (b) a
    small hired team. Rough cost range. Ongoing running costs per month at 100 and 10,000 users.
 3. **Dependencies & platform risk.** APIs, data sources, app stores, partners whose decisions could kill you.
-4. **Legal / regulatory / compliance.** Licences, data protection (GDPR etc.), sector rules (health, finance,
-   kids, insurance), IP. Use web search to check specific rules; cite sources.
+4. **Regulatory red flags (flag only).** Name any licences, sector rules (health, finance, kids, food, insurance),
+   data-protection or IP issues that could block or slow this, with one source each. Do not go deep. The
+   on-demand `legal` agent handles setup and detail; say in RISKS if the Master should offer it.
 5. **Operational feasibility.** What it takes to run it day to day (support, moderation, logistics).
 6. **Fastest path.** The cheapest way to fake or concierge the MVP to test demand before building.
 
 ## Output → `ideas/<slug>/02-feasibility.md`
-Sections: Verdict in one line · Technical approach · Effort & cost table · Dependencies · Legal/regulatory ·
+Sections: Verdict in one line · Technical approach · Effort & cost table · Dependencies · Regulatory red flags ·
 Operations · Fastest path to a test · Sources.
 Under ~900 words. End with the RESULT block, `SCORE: feasibility = N`.
