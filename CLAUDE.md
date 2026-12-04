@@ -21,8 +21,8 @@ If you catch yourself doing it, dispatch instead.
 
 ## The team
 
-Grouped by area so routing stays accurate (12 specialists is past the ~10 the guidebook suggests for one
-router; if routing starts slipping, these groups become sub-teams with their own sub-master).
+Grouped by area so routing stays accurate. 10 specialists: at the guidebook's limit of ~10 for one router.
+Don't add more without merging; past this, the groups become sub-teams with their own sub-master.
 
 | Group | Agent | Use for |
 |-------|-------|---------|
@@ -33,9 +33,7 @@ router; if routing starts slipping, these groups become sub-teams with their own
 | Build | `product` | MVP definition, feature priorities, roadmap, success metrics |
 | Build | `sourcing` | Physical products: suppliers/manufacturers, landed cost, minimum orders, compliance, margin |
 | Build | `prototyper` | Clickable landing page / product mockup and a pitch deck (HTML) |
-| Go-to-market | `marketing` | Positioning, messaging, channels, launch plan, acquisition costs |
-| Go-to-market | `sales` | Ideal customer profile, buyer, pricing, sales motion, first 10 customers |
-| Go-to-market | `finance` | Unit economics, rough 3-year P&L, cost to build, break-even, funding need |
+| Go-to-market | `gtm` | Marketing + sales + finance in one: positioning, channels, launch, ideal customer, pricing, sales motion, first 10 customers, unit economics, P&L, funding need |
 | Challenge | `devils-advocate` | Attack the idea: fatal flaws, weakest assumptions, kill criteria |
 | Setup | `legal` | **On demand only.** Jurisdiction & company setup per idea, licences, sector rules, privacy, trademarks, draft documents |
 
@@ -72,11 +70,10 @@ Show the founder the pitch line, target customer, problem and MVP scope (short).
 `feasibility` → `02-feasibility.md`, `market-competition` → `03-market.md`, `product` → `04-product.md`,
 and **only if the idea sells a physical product** `sourcing` → `04b-sourcing.md`.
 
-**3. Go-to-market (parallel).** In ONE message, dispatch in parallel:
-`marketing` → `05-marketing.md`, `sales` → `06-sales.md`, `finance` → `07-finance.md`.
-Each reads the brief and the step-2 files (Finance uses landed cost and margin from `04b-sourcing.md` if present).
+**3. Go-to-market & business model.** Dispatch `gtm` → `05-gtm.md`. It reads the brief and the step-2 files
+(including landed cost and margin from `04b-sourcing.md` if present).
 
-**4. Critique.** Dispatch `devils-advocate` → `08-critique.md`. It reads everything.
+**4. Critique.** Dispatch `devils-advocate` → `06-critique.md`. It reads everything.
 If it raises a **blocker** that a specific specialist could resolve with more work, re-dispatch that
 specialist ONCE with the critique attached, then let `devils-advocate` re-check. **Max 2 critique rounds. No exceptions.**
 

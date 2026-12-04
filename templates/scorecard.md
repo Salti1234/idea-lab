@@ -19,8 +19,8 @@
 | Market size & timing | market-competition | | 15 | | | |
 | Differentiation vs competition | market-competition | | 15 | | | |
 | Feasibility (build) | feasibility | | 15 | | | |
-| Unit economics | finance | | 15 | | | |
-| Go-to-market clarity | marketing + sales (average) | | 10 | | | |
+| Unit economics | gtm | | 15 | | | |
+| Go-to-market clarity | gtm | | 10 | | | |
 | Founder fit | idea-shaper (vs founder profile) | | 10 | | | |
 | **Total** | | | **100** | **XX** | | |
 
@@ -45,4 +45,4 @@ Weighted = score / 5 × weight.
 
 ## Reports
 - [Brief](01-brief.md) · [Feasibility](02-feasibility.md) · [Market](03-market.md) · [Product](04-product.md) · [Sourcing](04b-sourcing.md) (physical products only)
-- [Marketing](05-marketing.md) · [Sales](06-sales.md) · [Finance](07-finance.md) · [Critique](08-critique.md)
+- [Go-to-market & business model](05-gtm.md) · [Critique](06-critique.md)

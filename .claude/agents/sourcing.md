@@ -10,7 +10,7 @@ it in the customer's hands, and what's the margin?*
 
 ## Inputs
 `ideas/<slug>/01-brief.md` (or the product described in the dispatch), `memory/founder-profile.md` (budget,
-geography, target markets). If it exists, `06-sales.md` for the selling price.
+geography, target markets). If it exists, `05-gtm.md` for the selling price (otherwise use competitor prices from `03-market.md`).
 
 ## Research (max ~10 web searches)
 1. **Sourcing routes.** Compare the realistic options: private-label manufacturer (Alibaba, Made-in-China,
@@ -32,4 +32,4 @@ geography, target markets). If it exists, `06-sales.md` for the selling price.
 Sections: Headline · Sourcing routes · Supplier shortlist · Landed cost table · Margin & cash needed ·
 Compliance · Risks · Next step (e.g. "order 3 samples from X, Y, Z") · Sources.
 Under ~900 words. End with the RESULT block with no SCORE line, but put `LANDED_COST: <per unit>` and
-`GROSS_MARGIN: <%>` in KEY FINDINGS so Finance can use them.
+`GROSS_MARGIN: <%>` in KEY FINDINGS so the `gtm` agent can use them for unit economics.

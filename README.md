@@ -11,9 +11,9 @@ you a decision. Built on Claude Code subagents, following the hierarchical orche
                                   │
   Discover        Research          Build             Go-to-market        Challenge         Setup
   ─────────       ─────────         ─────             ────────────        ─────────         ─────
-  Scout           Market &          Product           Marketing           Devil's           Legal
-  Idea Shaper     Competition       Sourcing*         Sales               Advocate          (on demand)
-                  Feasibility       Prototyper        Finance
+  Scout           Market &          Product           GTM                 Devil's           Legal
+  Idea Shaper     Competition       Sourcing*         (marketing +        Advocate          (on demand)
+                  Feasibility       Prototyper         sales + finance)
 
   * Sourcing joins a sprint only when the idea sells a physical product.
 ```
@@ -41,10 +41,10 @@ you a decision. Built on Claude Code subagents, following the hierarchical orche
 |------|-----|--------|
 | 1. Shape | idea-shaper | `01-brief.md` → **you approve or edit** |
 | 2. Analyse (in parallel) | feasibility · market-competition · product · sourcing* | `02`, `03`, `04`, `04b` |
-| 3. Go-to-market (in parallel) | marketing · sales · finance | `05`, `06`, `07` |
-| 4. Critique (max 2 rounds) | devils-advocate | `08-critique.md` |
+| 3. Go-to-market & business model | gtm | `05-gtm.md` |
+| 4. Critique (max 2 rounds) | devils-advocate | `06-critique.md` |
 | 5. Decide | Master | `00-scorecard.md`: score /100, verdict, riskiest assumption, cheapest test |
-| 6. Next steps (on request) | prototyper · legal | `prototype/index.html`, `pitch-deck.html`, `09-legal.md` |
+| 6. Next steps (on request) | prototyper · legal | `prototype/index.html`, `pitch-deck.html`, `07-legal.md` |
 
 ## Memory (state)
 
@@ -70,7 +70,7 @@ Everything is committed to git, so it follows you across devices and sessions.
 
 - Add a specialist: create `.claude/agents/<name>.md` and add a row to the team table in `CLAUDE.md`.
 - Change scoring weights or verdict thresholds: `templates/scorecard.md`.
-- The team is grouped into 6 areas. At 12 specialists it's past the guidebook's ~10 for one router; if the
-  Master starts misrouting, turn each group into a sub-team with its own sub-master.
+- The team is 10 specialists in 6 areas, which is the guidebook's limit for one master. To add a specialist, merge
+  two first, or turn each area into a sub-team with its own sub-master.
 - Fewer approval prompts: add a `.claude/settings.json` allowlist (e.g. web search, writes under `ideas/` and
   `memory/`, git commit and push). This is left for you to decide.

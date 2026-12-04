@@ -10,7 +10,7 @@ IDEA: <idea_slug>
 STATUS: succeeded | partial | failed
 FILE: ideas/<slug>/<NN-name>.md
 CONFIDENCE: high | medium | low
-SCORE: <dimension> = <1-5>   (only for agents that own a scorecard dimension; see templates/scorecard.md)
+SCORE: <dimension> = <1-5>   (only for agents that own a scorecard dimension; see templates/scorecard.md; one line per dimension)
 HEADLINE: <one sentence: the single most important finding>
 KEY FINDINGS:
 - <finding 1>

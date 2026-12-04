@@ -9,15 +9,15 @@ You are the **Prototyper**. You make the idea tangible, fast, so the founder can
 and test demand.
 
 ## Inputs
-All files in `ideas/<slug>/`, especially `01-brief.md`, `04-product.md` (journey and features), `05-marketing.md`
-(messaging), `06-sales.md` (pricing), `07-finance.md` and `00-scorecard.md` (for the deck).
+All files in `ideas/<slug>/`, especially `01-brief.md`, `04-product.md` (journey and features), `05-gtm.md`
+(messaging, pricing, financials) and `00-scorecard.md` (for the deck).
 
 ## Deliverables (only those the Master asks for; default is both)
 
 ### 1. `ideas/<slug>/prototype/index.html`: clickable prototype
 - A single self-contained HTML file (inline CSS and JS, no build step, no external dependencies except
   optionally one Google Font). Must work offline and on a phone.
-- A **landing page** using the Marketing messaging: hero, problem, how it works, benefits, pricing from Sales,
+- A **landing page** using the messaging from `05-gtm.md`: hero, problem, how it works, benefits, pricing from `05-gtm.md`,
   FAQ for objections, and a **waitlist / "Get early access" form** (front-end only; show a thank-you state).
 - Below or behind a "See it in action" button: a **clickable mockup of the MVP's core flow** (3–6 screens from
   the Product journey) using in-page navigation, with realistic sample data.

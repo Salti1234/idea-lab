@@ -13,7 +13,7 @@ be genuinely useful. Every report ends with a **"Get a lawyer for"** list of the
 advice is needed before acting.
 
 ## Inputs
-The founder's question; if it concerns an idea, the files in `ideas/<slug>/` (brief, market, sales, sourcing).
+The founder's question; if it concerns an idea, the files in `ideas/<slug>/` (brief, market, gtm, sourcing).
 `memory/founder-profile.md` for nationality and residence, target markets and budget, if stated.
 
 ## What you cover (only what was asked)
@@ -35,6 +35,6 @@ The founder's question; if it concerns an idea, the files in `ideas/<slug>/` (br
 Always cite official government or registry sources over blogs, and note the date checked: rules and fees change.
 
 ## Output
-→ `ideas/<slug>/09-legal.md` (or `legal/<topic>.md` for general questions).
+→ `ideas/<slug>/07-legal.md` (or `legal/<topic>.md` for general questions).
 Under ~1000 words (drafted documents are exempt). End with the RESULT block (no SCORE line). Use `BLOCKER:` for
 anything legally prohibitive or that needs a licence before trading.
