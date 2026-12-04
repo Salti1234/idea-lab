@@ -8,3 +8,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | - | master | profile: mechanical engineer, owns tools, lives west end, will self-install
 2026-12-04 00:00 | curtains-ottawa | master | founder edits at checkpoint: self-install, China sourcing, west-end focus; re-dispatched idea-shaper (revision 1/2)
 2026-12-04 00:00 | curtains-ottawa | idea-shaper | brief revised (rev 1): self-install, west-end beachhead, China as hypothesis; founder_fit 4; awaiting checkpoint
+2026-12-04 00:00 | curtains-ottawa | product | 04-product.md written (confidence low)
