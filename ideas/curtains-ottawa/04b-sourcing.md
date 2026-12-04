@@ -35,6 +35,8 @@ Spec: 14 cordless roller/zebra blinds, 1 motorised patio-door zebra, great-room 
 | Fasteners and consumables | 60 | 60 | 60 |
 | **Landed cost per home** | **≈$2,690** | **≈$3,350** | **≈$3,150** |
 
+> **Note (2026-12-04):** superseded for zebra blinds by a real supplier quote. See "Update: real RunChen quote (2026-12-04)" at the end of this file.
+
 GST/HST (13%) on imports is recoverable as an input tax credit once you register, so it affects cash flow but is not a cost.
 
 ## Margin and cash needed
@@ -89,6 +91,114 @@ KEY FINDINGS:
 RISKS / OPEN QUESTIONS:
 - Canadian dealer pricing and lead times are unpublished (assumed ~40% of retail, 1-3 wks); Chinese duty, surtax and HS codes for blinds and tracks need a broker's opinion
 - China 3-4 wk express lead time against possession dates; Textile Labelling and CSA/cUL motor charger requirements to be checked by legal
+BLOCKER: none
+=== END ===
+```
+
+## Update: real RunChen quote (2026-12-04)
+
+**Headline.** The quote is real and cheap: **US$22–44/m² of zebra fabric, US$42 per motor**. That makes RunChen a **motor play, not a whole-home play**. A motor lands at about **$82 in CAD**, against a $450 upsell price (**~79% GM**). A cordless zebra home shipped alone lands at **~$2,590**, worse than the Canadian Essential build (~$2,050). It beats Canada only when **3 homes share one shipment**. Supplier: Shouguang RunChen (Weifang, Shandong, founded 2008), an example to verify, not an endorsement. Rate used: **US$1 = C$1.40** [ASSUMPTION]. The rate was ~1.40 in early Nov 2026, with a 1.38–1.42 range over 30 days.
+
+**Catalogue (19 pp, no prices).** RunChen makes roller, zebra (single, double-layer, fabric-wrapped and insert cassettes), Shangri-la, vertical, honeycomb, aluminium and faux-wood venetian, and outdoor blinds, plus curtains and tracks. Zebra controls offered: **bead chain (plastic/metal/rope), cordless, wand, motorised**. The badges shown are textile ones only: OEKO-TEX 100, SGS, REACH. There is **no CE/UL/CSA/FCC/ISED mark, no motor brand, and no battery or plug-in spec**. The pictured remote is a generic multi-channel LCD unit.
+
+### 1. Arithmetic check (all three totals are correct)
+Area = width × 1.17 m: 1.164 + 1.381 + 1.726 = **4.271 m²**.
+
+| Option | Fabric US$ | Per blind, no motor | Per blind, with motor | Total US$ | All-in US$/m² | Avg per blind incl. freight |
+|---|---|---|---|---|---|---|
+| Double zebra $44 | 187.90 | 51 / 61 / 76 | 93 / 103 / 118 | **623.90** ✓ | 146 | 208 |
+| A zebra $22 | 93.95 | 26 / 30 / 38 | 68 / 72 / 80 | **402.95** ✓ | 94 | 134 |
+| Fabric-wrapped $25 | 106.76 | 29 / 35 / 43 | 71 / 77 / 85 | **415.76** ✓ | 97 | 139 |
+
+In option 2 the **motor is 57% of the goods value**. Freight is US$61–103 per blind.
+
+### 2. DDP check: "TAX not included" means it is probably *not* DDP
+On a courier import from China, UPS clears customs and bills the receiver for:
+- **Duty 18% MFN** under 6303.92 (synthetic interior blinds; confirmed in the CBSA 2026 schedule). China gets no preference. CUSMA's higher duty-free courier thresholds (C$150 duty / C$40 tax) apply **only to US/Mexico-origin goods**. For China the threshold is **C$20**, so everything here is dutiable.
+- **HST 13%** on (value for duty + duty).
+- **UPS brokerage** of ~C$60 for a C$300–600 entry [ASSUMPTION], plus a **C$12 disbursement fee** on international air (UPS, from 6 Sep 2026). There is a C$10 paper-invoice fee if no electronic invoice is sent.
+
+| 3-blind order, C$ | Double | A zebra | Fabric-wrapped |
+|---|---|---|---|
+| As quoted (true DDP) | 873 | **564** | 582 |
+| + duty 18% (goods only) | 79 | 55 | 59 |
+| + HST 13% | 67 | 47 | 50 |
+| + UPS brokerage and disbursement | 72 | 72 | 72 |
+| **Worst case, not DDP** | **1,092** | **739** | **763** |
+| Per motorised blind, worst case | 364 | **246** | 254 |
+
+**Ask RunChen to confirm in writing:** (1) the Incoterm on the commercial invoice: "**DDP Kanata, duty, GST/HST and UPS brokerage all prepaid; receiver pays nothing**"; (2) the **HS code** and **declared value** they will use. Refuse undervaluation, because the importer carries any CBSA penalty. (3) Whether UPS is billed "bill duties to shipper". (4) What "TAX not included" means: Chinese VAT, or Canadian tax?
+
+### 3. Scaled to an 18-window west-end home
+Window mix [ASSUMPTION]: 6 × 120×150, 6 × 90×120, 3 × 60×90 (baths), 2 × 180×150 (great room), 1 × 180×210 (patio). That is 28.1 m², or **29.5 m² billed** with a 1 m²-per-blind minimum [ASSUMPTION: ask].
+
+Other inputs:
+- Cordless add-on: +US$6/blind [ASSUMPTION: price unknown].
+- Motor kit: US$42 + US$10 for a remote or charger [ASSUMPTION].
+- Remake reserve 8%; fasteners $60.
+
+Freight does not scale linearly: long boxes (≥1.2 m) are charged on dimensional weight and UPS adds handling fees. The quote implies US$61/blind for 3 blinds. **Per home, 18 blinds ≈ US$700 (C$980)** [ASSUMPTION]. **Three homes consolidated** cost about C$630/home by air, or about C$400/home by LCL sea (adds 6–10 wks). Brokerage then drops to ~C$40/home on one commercial entry.
+
+| Landed per home, C$ (duty included, HST excluded) | 1 home, express | 3 homes, air | 3 homes, sea |
+|---|---|---|---|
+| (i) A zebra, all cordless | **2,587** | 2,129 | 1,881 |
+| (i) Fabric-wrapped, all cordless | 2,745 | 2,287 | 2,039 |
+| (ii) A zebra + 3 motorised | 2,834 | 2,376 | 2,127 |
+| (ii) A zebra, all 18 motorised | 4,065 | 3,687 | 3,438 |
+| (ii) Double zebra + 3 motorised | 3,990 | 3,612 | 3,364 |
+
+On a true per-home DDP quote (no duty or broker on top), the A-zebra cordless home would land at ~C$2,260.
+
+If the founder is **not HST-registered**, import HST (~C$160–180/home) is a real cost. Register voluntarily to recover it as an input tax credit.
+
+**What changed vs the earlier table:**
+- Cordless blinds come out at ~C$60/blind of goods, not $45. The earlier figure was close.
+- Duty is now confirmed at **18%** (was ~17% [ASSUMPTION]).
+- Freight at ~C$980 per home is *higher* than the earlier $800.
+- Motors are far cheaper: a ~C$100 motorised blind vs the earlier $150–200.
+
+Net: **one-home China is still not viable**. Consolidation is now quantified.
+
+### 4. Margin impact at the 05-gtm prices (after 2.7% card fees)
+| Build | Price | 1 home | 3 homes, air | 3 homes, sea | 05-gtm (Canada) |
+|---|---|---|---|---|---|
+| Essential = A zebra, cordless | $3,200 | **16%** | 31% | 38% | 33% |
+| Comfort ≈ fabric-wrapped, cordless | $4,500 | 36% | 47% | **52%** | 41% |
+| **Motor upsell**, per window | $450 | **~79%** (~C$82 extra landed: motor + remote − cordless, plus 18% duty and 8% reserve) | | | ~41% (Canada, ~+$255/motor) |
+
+A whole motorised blind lands at **~C$205–250**, worst case. The upsell price covers even the full blind.
+
+Caveat: "Comfort ≈ zebra" is a substitute spec. 05-gtm's Comfort uses top-down/bottom-up cellular and solar screens. RunChen makes both, but they were not quoted.
+
+### 5. Compliance and risks
+- **Corded rules (SOR/2019-97):** manual zebra blinds use a **continuous bead-chain loop**, which is non-compliant unless it is tensioned or ≤44 cm. **Order cordless, wand or motorised only**, and get a written SOR/2019-97 statement or test report.
+- **Motors:** the US$42 motor is unbranded and uncertified. RF motors and remotes are radio devices, so they need **ISED certification (IC number)**. Any plug-in adapter or USB charger needs **CSA/cUL**. Ask: Li-ion battery with USB-C? What charger? Ask for the IC/FCC ID and the battery's UN38.3 report.
+- **Textile Labelling:** blinds are probably exempt [verify with `legal`], but get the fibre content in writing anyway.
+- **Quality and remakes:** remakes take ~3–4 weeks by courier, and there is no local service for motor faults. Order samples first and keep spare motors.
+- **Consumer vs business quote:** this quote came as a consumer. **Re-quote as a business** with a BN/HST number: ask for tiered m² pricing at 30 m² and 90 m², a sample kit, and Incoterms in writing.
+
+### 6. Next steps
+1. **Order these 3 blinds** as a business-account sample, DDP confirmed in writing. Test the motor, charger, remote range and fabric.
+2. Ask RunChen for: cordless and wand prices; minimum billable area; the motor brand, battery spec and IC/FCC ID; a CSA/cUL charger; an 18-blind DDP quote and a 54-blind LCL quote; and the remake policy.
+3. **When China wins:** (a) **motor upsells now**: ship motorised zebras alone or with Canadian blinds; (b) whole homes only at **3+ homes per shipment** with ≥8 weeks of lead time. **Canada stays the default** for single-home, time-critical orders.
+
+**Sources:** RunChen catalogue 2026 (founder upload); [CBSA ch. 63 (2026)](https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/ch63-2026-eng.pdf); [UPS Canada (disbursement fee)](https://www.ups.com/ca/); [UPS brokerage rates](https://www.ups.com/ca/en/supplychain/tools/surcharges/brokerage-general-rates); [Finder USD/CAD](https://www.finder.com/ca/international-money-transfers/currency-exchange-rates/usd-cad-exchange-rate); [exchange-rates.org](https://www.exchange-rates.org/Rate/USD/CAD); [CBSA courier imports](https://cbsa-asfc.gc.ca/import/courier/lvs-efv/prsn-eng.html).
+
+```
+=== RESULT ===
+AGENT: sourcing
+IDEA: curtains-ottawa
+STATUS: succeeded
+FILE: ideas/curtains-ottawa/04b-sourcing.md
+CONFIDENCE: medium
+HEADLINE: The real RunChen quote (US$22-44/m², US$42 motor) makes China a strong source for motorised upsells (~79% GM) but not for single-home packages; whole homes only beat Canada when 3+ homes share a shipment, and "TAX not included" means the quote is probably not DDP.
+KEY FINDINGS:
+- LANDED_COST: 3-blind quote C$564 if truly DDP, C$739 worst case (C$246 per motorised blind); 18-window cordless A-zebra home C$2,587 (1 home, express) / C$2,129 (3 homes, air) / C$1,881 (3 homes, LCL sea); a motor adds ~C$82 landed
+- GROSS_MARGIN: Essential $3,200 on RunChen zebra 16% (1 home) / 31% / 38% vs 33% Canada; Comfort-equivalent $4,500 36% / 47% / 52% vs 41%; motor upsell $450 ~79% vs ~41% with Canadian motors
+- Duty confirmed at 18% MFN (HS 6303.92), plus 13% HST and ~C$72 UPS fees if not DDP; the China de minimis is C$20 (the CUSMA thresholds don't apply)
+RISKS / OPEN QUESTIONS:
+- Motor is unbranded and uncertified: needs ISED (IC) for RF and CSA/cUL for any charger; battery spec unknown; catalogue shows only textile certs (OEKO-TEX, SGS, REACH)
+- DDP, HS code, declared value, cordless price and minimum billable area are unconfirmed; window mix and per-home freight (C$980) are assumptions; 3-4 wk remakes
 BLOCKER: none
 === END ===
 ```

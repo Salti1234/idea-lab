@@ -22,3 +22,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | curtains-ottawa | devils-advocate | round 2: both blockers resolved; inflated scores noted
 2026-12-04 00:00 | curtains-ottawa | master | scorecard: PIVOT, 52/100 (59 unadjusted); riskiest assumption = price above market; test = FB/ads offer + builder outreach
 2026-12-04 00:00 | curtains-ottawa | prototyper | prototype/index.html (test landing page) + builder-pitch.html created
+2026-12-04 00:00 | curtains-ottawa | sourcing | update with real RunChen quote: China wins for motor upsells (~79% GM), whole homes only when 3+ consolidated; quote likely not DDP
