@@ -15,3 +15,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | curtains-ottawa | master | step 2 complete; dispatched gtm
 2026-12-04 00:00 | curtains-ottawa | gtm | 05-gtm.md written (gtm_clarity 3, unit_economics 3; confidence medium)
 2026-12-04 00:00 | curtains-ottawa | master | step 3 complete; dispatched devils-advocate round 1
+2026-12-04 00:00 | curtains-ottawa | devils-advocate | 06-critique.md round 1: 2 blockers (pricing/cost; move-in timeline), inflated: unit_economics, feasibility, founder_fit, problem_demand
+2026-12-04 00:00 | curtains-ottawa | master | re-dispatched gtm to resolve blockers (critique round 1 of 2)
