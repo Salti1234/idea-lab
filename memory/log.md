@@ -31,3 +31,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | velogics-vertical | master | founder: run HEAD TO HEAD (HVAC vs real estate) and add unanalysed industries; re-dispatched idea-shaper (revision 2/2, final)
 2026-12-06 00:00 | velogics-vertical | idea-shaper | brief rev 2 (final): 54 industries; contenders HVAC 4.30 vs real estate 3.90; generators folded into HVAC
 2026-12-06 00:00 | velogics-vertical | master | step 2 head-to-head: dispatched feasibility, market-competition, product (no sourcing: not physical)
+2026-12-06 00:00 | velogics-vertical | product | 04-product.md: RE cheaper/faster to ship; HVAC proves ROI faster and stickier
