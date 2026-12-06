@@ -29,3 +29,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | velogics-vertical | master | founder edits: add real estate, towing, trucking and others; re-dispatched idea-shaper (revision 1/2) with velogics profile only
 2026-12-06 00:00 | velogics-vertical | idea-shaper | brief rev 1: 21 industries; HVAC 4.30, restoration 3.95, real estate 3.90; awaiting checkpoint
 2026-12-06 00:00 | velogics-vertical | master | founder: run HEAD TO HEAD (HVAC vs real estate) and add unanalysed industries; re-dispatched idea-shaper (revision 2/2, final)
+2026-12-06 00:00 | velogics-vertical | idea-shaper | brief rev 2 (final): 54 industries; contenders HVAC 4.30 vs real estate 3.90; generators folded into HVAC
+2026-12-06 00:00 | velogics-vertical | master | step 2 head-to-head: dispatched feasibility, market-competition, product (no sourcing: not physical)
