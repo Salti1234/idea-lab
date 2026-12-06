@@ -33,3 +33,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | velogics-vertical | master | step 2 head-to-head: dispatched feasibility, market-competition, product (no sourcing: not physical)
 2026-12-06 00:00 | velogics-vertical | product | 04-product.md: RE cheaper/faster to ship; HVAC proves ROI faster and stickier
 2026-12-06 00:00 | velogics-vertical | feasibility | 02-feasibility.md: feasibility A(HVAC)=3, B(RE)=4
+2026-12-06 00:00 | velogics-vertical | market-competition | 03-market.md: A demand4/size4/diff2; B demand3/size2/diff2
+2026-12-06 00:00 | velogics-vertical | master | step 2 complete; dispatched gtm (head-to-head)
