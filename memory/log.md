@@ -23,3 +23,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | curtains-ottawa | master | scorecard: PIVOT, 52/100 (59 unadjusted); riskiest assumption = price above market; test = FB/ads offer + builder outreach
 2026-12-04 00:00 | curtains-ottawa | prototyper | prototype/index.html (test landing page) + builder-pitch.html created
 2026-12-04 00:00 | curtains-ottawa | sourcing | update with real RunChen quote: China wins for motor upsells (~79% GM), whole homes only when 3+ consolidated; quote likely not DDP
+2026-12-06 00:00 | velogics-vertical | master | new sprint: pick an industry to specialise Velogics; context saved; dispatched idea-shaper (SHAPE, vertical comparison)
