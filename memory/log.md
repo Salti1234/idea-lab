@@ -37,3 +37,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | velogics-vertical | master | step 2 complete; dispatched gtm (head-to-head)
 2026-12-06 00:00 | velogics-vertical | gtm | 05-gtm.md: A clarity4/ue3 LTV:CAC 3.4; B clarity3/ue2 LTV:CAC 1.4
 2026-12-06 00:00 | velogics-vertical | master | step 3 complete; dispatched devils-advocate round 1
+2026-12-06 00:00 | velogics-vertical | devils-advocate | round 1: 3 blockers (churn asymmetry, test too small/seasonal, tune-ups claim unbaselined); leader flips under plausible rescoring
+2026-12-06 00:00 | velogics-vertical | master | re-dispatched gtm for blockers 1-2 (round 1 of 2); blocker 3 needs founder client data
