@@ -72,3 +72,15 @@ Fences 3.30, painting 3.20, towing 2.90, trucking 2.80 and event planning 2.40 a
 ## Reports
 - [Brief (54 industries)](01-brief.md) · [Feasibility](02-feasibility.md) · [Market](03-market.md) · [Product](04-product.md)
 - [Go-to-market & economics](05-gtm.md) · [Critique, rounds 1–2](06-critique.md)
+
+## Addendum 2026-12-06: normalised market study (16 industries)
+See [market-study/MARKET-STUDY.md](market-study/MARKET-STUDY.md) ([HTML](market-study/market-study.html)).
+
+Base case: **remodelling 63.4**, HVAC 53.0, restoration 50.0, real estate 47.8, generators 42.7.
+
+- Remodelling stays #1 under the four requested stress tests.
+- It **loses #1 to HVAC** if missed leads are less often lost for planned projects than for emergencies (30% vs 70%).
+- It **drops to #3** if the typical remodelling job is US$10k rather than US$15k.
+- **HVAC is top 3 in every scenario.**
+
+This supersedes the brief's desk scores for ranking. The test should include remodelling as an arm.
