@@ -78,3 +78,42 @@ BLOCKER: The "180+ tune-ups" claim needs baseline data before C5 = 5 stands, res
 INFLATED_SCORES: brief C5_HVAC (5→3–4), brief C7_HVAC (4→3), brief C3_RE (5→3–4), unit_economics_A (3→2), gtm_clarity_A (4→3)
 DEFLATED_SCORES: brief C2_RE (4→5), unit_economics_B (2→2–3 with an annual plan)
 === END ===
+
+---
+
+## Round 2
+
+**Bottom line:** Blockers 1 and 2 are resolved. Blocker 3 no longer blocks a "test, then decide" verdict, but it would still block any verdict that leans HVAC on the scorecard. Three smaller problems remain. The brief's scores have not been revised.
+
+### Blocker status
+1. **Churn asymmetry: resolved.** Both verticals are now at 4.5%, with 3/6% and agency-lifetime columns added. I re-derived every row: A 198/0.045/2,900 = **1.52**, B 238/0.045/3,800 = **1.39**, templated A **2.13**, founder-SEO 3 h **0.91**, A at a 12-month life **0.82**. Annual-plan LTVs are also correct (2,140/0.425 = $5.0k → 1.3; 75% renewal → 2.25). The "3×" claim is withdrawn, and the result is a tie.
+2. **Test too small and seasonal: resolved.** The n for two proportions checks out (15% vs 9% → ~459 per arm; 15% vs 7.5% → ~277). I re-ran the ±4-point simulation (200k runs) and matched the table within 1 point (82/17/0, 71/28/1, 33/59/8, 18.5/63/18.5). Expected pilots (6.3 / 5.0) and the ~118 h capacity budget are correct. The window is aligned, real estate is scored on rates, and a spring re-check is added.
+3. **"180+ tune-ups" baseline: weakened, no longer blocking.** Under "test, then decide", the scorecard no longer picks the vertical; the test does. The claim still props up C5 = 5 in 01-brief, which is unrevised (4.30 vs 3.90). If the master's verdict cites the scorecard lean, this blocks again. The client data would still help as the HVAC case study.
+
+### Still unresolved or new
+- **The most likely test outcome is decided by an input nobody has.** At the desk rates, a tie is about 60% likely, and tie rule 2 then turns entirely on founder hours (< or ≥ 20 h/week) and whether an SEO contractor exists. Those facts cost nothing to collect and should be gathered **before** Jan 4, not after Mar 5.
+- **HVAC's pilot gate has the same baseline flaw as the 180 tune-ups claim.** "≥ 3 recovered bookings in 30 days" does not separate bookings Velogics recovered from ones the shop would have made anyway. Count only after-hours calls that previously went to voicemail, and compare against the shop's own figure for the same weeks last year.
+- **Real estate's re-sized market is a little generous.** It uses "40% on FUB-type CRMs", but v1 integrates only with FUB. It also divides team members by the median team size, and because the mean team is larger than the median, that overcounts teams. The true gap is probably closer to 1.9× than 1.3×. This changes nothing in the decision.
+- **Booked-call rate measures demand for a conversation, not the close rate.** A's MRR lead rests on 2.4 vs 1.4 clients/month. The test assumes equal booked-call → pilot conversion (35%), and about 6 vs 5 pilots cannot rank close rates. GTM says so; the master should not read a booked-call win as proof of A's throughput.
+
+**Final scores.** 05-gtm's own scores are now fair (unit_economics A = 2, B = 2; gtm_clarity A = 3, B = 3). The brief's scores are still inflated.
+
+=== RESULT ===
+AGENT: devils-advocate
+IDEA: velogics-vertical
+STATUS: succeeded
+FILE: ideas/velogics-vertical/06-critique.md
+CONFIDENCE: medium
+HEADLINE: The revised GTM fixes the churn asymmetry and the underpowered test (arithmetic and simulation reproduce), so "test, then decide" stands; the tune-up baseline now only weakens the brief's scorecard.
+KEY FINDINGS:
+- LTV:CAC at 4.5% verified: A 1.52, B 1.39, templated A 2.13, founder-SEO A <1; the economics tie.
+- The sample-size maths (~459 / ~277 per arm) and the n = 120 ±4-point simulation reproduce within 1 point; capacity of ~118 h ≈ 15 h/week checks out.
+- A tie (~60%) is the most likely outcome, and the tie rule depends on founder hours and SEO-contractor status, which are still unknown.
+- The 1.3–1.9× market gap is arithmetically correct but generous to real estate (FUB-only integration, median team size); the real gap is nearer 1.9×.
+RISKS / OPEN QUESTIONS:
+- HVAC's pilot gate (≥ 3 recovered bookings) has no baseline; it needs a voicemail-only or last-year comparison.
+- 01-brief is unrevised (C5 = 5, C7 = 4, real estate C3 = 5; 4.30 vs 3.90) and should not be cited as a lean towards HVAC.
+BLOCKER: none (conditional: if the verdict relies on the brief's HVAC lead rather than the test, the unbaselined "180+ tune-ups" claim blocks again, resolvable by brief with the founder's client data)
+INFLATED_SCORES: brief C5_HVAC (5→3–4), brief C7_HVAC (4→3), brief C3_RE (5→3–4)
+DEFLATED_SCORES: brief C2_RE (4→5)
+=== END ===
