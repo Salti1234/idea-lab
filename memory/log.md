@@ -45,3 +45,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | velogics-vertical | master | scorecard: PIVOT -> decide by 8-week head-to-head test; HVAC 61 vs RE 60
 2026-12-06 00:00 | velogics-vertical | market-competition | market study data packs: 16 industries in 4 groups (schema-based)
 2026-12-06 00:00 | velogics-vertical | market-competition | MARKET-STUDY.md: normalised 16-industry study; remodelling 63.4, HVAC 53.0, restoration 50.0, RE 47.8
+2026-12-06 23:06 | velogics-vertical | master | published team page of market study + remodelling entry analysis: https://claude.ai/artifact/Sxu5ic3FWYSuuJNp9Q2R1D
