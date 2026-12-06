@@ -28,3 +28,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | - | master | split memory into separate ventures (personal, velogics); venture-separation rule added to CLAUDE.md
 2026-12-06 00:00 | velogics-vertical | master | founder edits: add real estate, towing, trucking and others; re-dispatched idea-shaper (revision 1/2) with velogics profile only
 2026-12-06 00:00 | velogics-vertical | idea-shaper | brief rev 1: 21 industries; HVAC 4.30, restoration 3.95, real estate 3.90; awaiting checkpoint
+2026-12-06 00:00 | velogics-vertical | master | founder: run HEAD TO HEAD (HVAC vs real estate) and add unanalysed industries; re-dispatched idea-shaper (revision 2/2, final)
