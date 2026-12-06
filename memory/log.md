@@ -39,3 +39,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | velogics-vertical | master | step 3 complete; dispatched devils-advocate round 1
 2026-12-06 00:00 | velogics-vertical | devils-advocate | round 1: 3 blockers (churn asymmetry, test too small/seasonal, tune-ups claim unbaselined); leader flips under plausible rescoring
 2026-12-06 00:00 | velogics-vertical | master | re-dispatched gtm for blockers 1-2 (round 1 of 2); blocker 3 needs founder client data
+2026-12-06 00:00 | velogics-vertical | gtm | rev 1: equal churn -> tie (A 1.5 vs B 1.4); test redesigned (120/vertical, booked-call rate); ties go to RE if capacity low
+2026-12-06 00:00 | velogics-vertical | master | dispatched devils-advocate round 2 (final)
