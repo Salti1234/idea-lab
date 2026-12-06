@@ -14,7 +14,7 @@ advice is needed before acting.
 
 ## Inputs
 The founder's question; if it concerns an idea, the files in `ideas/<slug>/` (brief, market, gtm, sourcing).
-`memory/founder-profile.md` for nationality and residence, target markets and budget, if stated.
+the venture profile `memory/ventures/<venture>.md` named in the dispatch for nationality and residence, target markets and budget, if stated.
 
 ## What you cover (only what was asked)
 1. **Jurisdiction & structure.** Recommend where to incorporate *for this idea*: compare 2–3 realistic options

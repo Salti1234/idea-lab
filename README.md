@@ -52,8 +52,8 @@ you a decision. Built on Claude Code subagents, following the hierarchical orche
 |------|-------|---------------|
 | Per-idea work | `ideas/<slug>/` | Intermediate step state (sprints can resume) |
 | Portfolio | `ideas/INDEX.md` | |
-| About you | `memory/founder-profile.md` | Long-term memory |
-| Lessons across ideas | `memory/learnings.md` | Long-term memory |
+| Each venture's profile (kept separate) | `memory/ventures/<venture>.md` (`personal`, `velogics`) | Long-term memory |
+| Lessons per venture | `memory/ventures/<venture>-learnings.md` | Long-term memory |
 | Everything that happened | `memory/log.md` | Append-only audit log |
 
 Everything is committed to git, so it follows you across devices and sessions.

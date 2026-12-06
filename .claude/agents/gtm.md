@@ -21,7 +21,7 @@ interactive interview steps**. You cannot ask the founder questions; make reason
 
 ## Inputs
 `ideas/<slug>/01-brief.md`, `02-feasibility.md` (build and running costs), `03-market.md` (competitors, pricing,
-market size), `04-product.md`, `04b-sourcing.md` if present (landed cost, margin), and `memory/founder-profile.md`
+market size), `04-product.md`, `04b-sourcing.md` if present (landed cost, margin), and the venture profile `memory/ventures/<venture>.md` named in the dispatch
 (budget, ambition, and any audience or network the founder already has, which is gold for distribution).
 Max ~10 web searches, mainly for pricing and CAC benchmarks.
 

@@ -1,10 +1,11 @@
-# Context: Velogics, choosing one industry to specialise in
+# Venture profile: Velogics (velogics.ai SaaS + velogics.ca agency)
+
+Use ONLY for ideas in the `velogics` venture. Never use the personal profile or personal learnings here.
 
 _Gathered 2026-12-06 by the master from the founder's answers and the company's public sites (velogics.ai, velogics.ca)._
 
-## The question
-Velogics serves service businesses across many industries. Which **single industry** should it specialise in
-to win more customers and grow faster across **North America**?
+## Current strategic question (sprint `velogics-vertical`)
+Which **single industry** should Velogics specialise in to win more customers and grow faster across **North America**?
 
 ## What Velogics sells
 - **velogics.ai** (SaaS, "The AI Front Office for Service Businesses"): à la carte "AI employees" in CAD.
@@ -33,4 +34,4 @@ to win more customers and grow faster across **North America**?
 
 ## Constraints and preferences
 - Market: **North America** (Canada + US); remote sales.
-- The founder wants focus "to have more success". Nothing yet on team size, sales capacity or funding.
+- The founder wants focus "to have more success". Team size, sales capacity and funding: not yet stated.

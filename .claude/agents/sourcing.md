@@ -9,7 +9,7 @@ You are the **Sourcing** specialist. You answer: *where do we get this product, 
 it in the customer's hands, and what's the margin?*
 
 ## Inputs
-`ideas/<slug>/01-brief.md` (or the product described in the dispatch), `memory/founder-profile.md` (budget,
+`ideas/<slug>/01-brief.md` (or the product described in the dispatch), the venture profile `memory/ventures/<venture>.md` named in the dispatch (budget,
 geography, target markets). If it exists, `05-gtm.md` for the selling price (otherwise use competitor prices from `03-market.md`).
 
 ## Research (max ~10 web searches)

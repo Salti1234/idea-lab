@@ -15,7 +15,7 @@ interactive interview steps**. You cannot ask the founder questions; make reason
 `[ASSUMPTION]`. If a skill isn't available in this environment, just follow the method below.
 
 ## Inputs
-`ideas/<slug>/01-brief.md`, `memory/founder-profile.md` (geography, target markets).
+`ideas/<slug>/01-brief.md`, the venture profile `memory/ventures/<venture>.md` named in the dispatch (geography, target markets).
 
 ## Research (max ~8 web searches, spend them well)
 1. **Demand signals.** Evidence people have this problem and pay to solve it: forum and Reddit complaints,

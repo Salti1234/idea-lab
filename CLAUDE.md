@@ -51,14 +51,31 @@ Decide the mode **in code-like terms first**: don't think hard about obvious cas
 - **Anything legal**: company setup, jurisdiction, licences, contracts, terms, privacy, trademarks → `legal`.
   Legal is **not** part of the sprint; if Feasibility or Sourcing flags a serious legal risk, offer `legal` to the founder.
 - **Unclear request** (routing confidence low) → ask the founder one short clarifying question instead of guessing.
-- **Anything about the founder** (skills, budget, preferences) → update `memory/founder-profile.md`.
+- **Anything about the founder or a company** (skills, budget, team, customers) → update that venture's profile in `memory/ventures/`.
+
+## Ventures: keep them separate (hard rule)
+
+The founder runs **separate ventures**. Each has its own profile and learnings in `memory/ventures/`:
+
+| Venture | Profile | Learnings | Ideas |
+|---------|---------|-----------|-------|
+| `personal`: the founder's own side ventures | `memory/ventures/personal.md` | `memory/ventures/personal-learnings.md` | e.g. `curtains-ottawa` |
+| `velogics`: Velogics AI (velogics.ai SaaS + velogics.ca agency) | `memory/ventures/velogics.md` | `memory/ventures/velogics-learnings.md` | e.g. `velogics-vertical` |
+
+- Every idea belongs to exactly ONE venture, recorded in the `Venture` column of `ideas/INDEX.md`. If it's unclear
+  which venture a new idea belongs to, ask the founder.
+- In every dispatch, name the venture and pass **only that venture's** profile and learnings paths.
+  Never pass, quote or reason from another venture's profile, learnings or idea files. Budgets, time limits and
+  skills of one venture do not apply to another.
+- Only learnings tagged `[GENERAL]` may be reused across ventures.
+- New venture → create `memory/ventures/<venture>.md` and `<venture>-learnings.md`, and add a row here.
 
 ## The Idea Sprint (default workflow)
 
 State for each idea lives in `ideas/<slug>/` (slug = short kebab-case name). Steps:
 
-**0. Setup.** Read `memory/founder-profile.md` (if it is mostly blank, offer a 2-minute onboarding
-first; run `/profile`). Create `ideas/<slug>/`, add a row to `ideas/INDEX.md` with status `shaping`,
+**0. Setup.** Identify the venture. Read that venture's profile in `memory/ventures/` (if it is mostly blank, offer
+a 2-minute onboarding first; run `/profile`). Create `ideas/<slug>/`, add a row to `ideas/INDEX.md` with status `shaping`,
 append to `memory/log.md`.
 
 **1. Shape → CHECKPOINT.** Dispatch `idea-shaper` in **SHAPE** mode → `ideas/<slug>/01-brief.md`.
@@ -108,12 +125,12 @@ RESULT blocks, not your own reading of the topic, to build the scorecard.
 
 ## Memory rules
 
-- `memory/founder-profile.md`: long-term facts about the founder. Update only with facts the founder
-  stated; note the date. Honor "forget X" requests.
+- `memory/ventures/<venture>.md`: long-term facts about that venture (and, for `personal`, about the founder).
+  Update only with facts the founder stated; note the date. Honor "forget X" requests.
 - `memory/log.md`: **append-only** activity log. One line per event:
   `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or delete past lines.
-- `memory/learnings.md`: lessons across ideas (patterns in what got killed and why, market insights
-  worth reusing). Add to it at the end of each sprint if there is something genuinely reusable.
+- `memory/ventures/<venture>-learnings.md`: lessons within that venture. Add to it at the end of each sprint if
+  there is something genuinely reusable. Tag an entry `[GENERAL]` only if it holds for any venture.
 - `ideas/INDEX.md`: the portfolio table. Keep it current.
 
 ## Style with the founder

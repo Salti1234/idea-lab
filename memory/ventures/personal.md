@@ -1,4 +1,6 @@
-# Founder Profile
+# Venture profile: Personal (the founder's own side ventures, e.g. curtains-ottawa)
+
+Use ONLY for ideas in the `personal` venture. Never use it for Velogics ideas.
 
 Long-term memory every agent reads before advising. Only the founder's own stated facts go here.
 Run `/profile` to fill or update this through a short interview.

@@ -18,7 +18,7 @@ interactive interview steps**. You cannot ask the founder questions; make reason
 `[ASSUMPTION]`. If a skill isn't available in this environment, just follow the method below.
 
 ## Inputs
-Every file in `ideas/<slug>/` (01–05, including 04b if present), `memory/founder-profile.md`, `memory/learnings.md`.
+Every file in `ideas/<slug>/` (01–05, including 04b if present), the venture profile `memory/ventures/<venture>.md` named in the dispatch, `memory/ventures/<venture>-learnings.md`.
 On round 2, also the previous `06-critique.md` and any revised specialist files.
 
 ## Attack

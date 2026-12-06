@@ -1,4 +1,6 @@
-# Cross-Idea Learnings
+# Learnings: Personal venture
+
+Lessons from the founder's own side ventures. Use only for `personal` ideas, except entries tagged [GENERAL].
 
 Reusable lessons the Master records at the end of sprints: patterns in what gets killed, market insights,
 channels that keep showing up, pricing benchmarks. Each entry: date, source idea, lesson.

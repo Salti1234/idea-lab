@@ -25,3 +25,5 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-04 00:00 | curtains-ottawa | sourcing | update with real RunChen quote: China wins for motor upsells (~79% GM), whole homes only when 3+ consolidated; quote likely not DDP
 2026-12-06 00:00 | velogics-vertical | master | new sprint: pick an industry to specialise Velogics; context saved; dispatched idea-shaper (SHAPE, vertical comparison)
 2026-12-06 00:00 | velogics-vertical | idea-shaper | brief: HVAC recommended (4.40), finalists restoration, plumbing; awaiting checkpoint
+2026-12-06 00:00 | - | master | split memory into separate ventures (personal, velogics); venture-separation rule added to CLAUDE.md
+2026-12-06 00:00 | velogics-vertical | master | founder edits: add real estate, towing, trucking and others; re-dispatched idea-shaper (revision 1/2) with velogics profile only
