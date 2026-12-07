@@ -47,3 +47,4 @@ Format: `YYYY-MM-DD HH:MM | <slug or -> | <actor> | <event>`. Never edit or dele
 2026-12-06 00:00 | velogics-vertical | market-competition | MARKET-STUDY.md: normalised 16-industry study; remodelling 63.4, HVAC 53.0, restoration 50.0, RE 47.8
 2026-12-06 23:06 | velogics-vertical | master | published team page of market study + remodelling entry analysis: https://claude.ai/artifact/Sxu5ic3FWYSuuJNp9Q2R1D
 2026-12-07 20:15 | velogics-vertical | master | team page: added 'What this means for Velogics' (revenue today vs modelled M12/M24, market-share headroom, bundle unit economics from 05-gtm)
+2026-12-07 20:21 | velogics-vertical | master | team page: removed current-revenue figure (4 x C$388) per founder; dropped current client/price rows from page data
